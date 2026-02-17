@@ -6,8 +6,17 @@ defaults:
   - /benchmark/nav/pointnav: pointnav_gibson
   - /habitat_baselines: habitat_baselines_rl_config_base
   - _self_
+g
+
+habitat:
+  dataset:
+    type: PointNav-v1
+    data_path: data/datasets/pointnav/habitat-test-scenes/{split}.json.gz
+    split: train
+    scenes_dir: data/scene_datasets
 
 habitat_baselines:
+  num_updates: 5
   verbose: False
   trainer_name: "ppo"
   torch_gpu_id: 0
