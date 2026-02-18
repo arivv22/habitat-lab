@@ -6,7 +6,7 @@ defaults:
   - /benchmark/nav/pointnav: pointnav_gibson
   - /habitat_baselines: habitat_baselines_rl_config_base
   - _self_
-g
+
 
 habitat:
   dataset:
